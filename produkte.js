@@ -206,5 +206,13 @@ window.PRODUKTE = [
   "b": "Liam",
   "q": "Discord, Channel: merch-ideen",
   "i": "produkte/26-yk-crystal-shirt/bild.png"
+ },
+ {
+  "n": "Yayk-Unterhose",
+  "d": "Eine Unterhose mit unserem Lieblingsmod als Motiv - Disclaimer: Yayk, falls du das ließt: wir alles mögen dich und wollen dich nur unterhalten! In keiner Weise gegen Yayk gestellt.",
+  "c": "Hosen",
+  "b": "zImad_unknown482",
+  "q": "Discord, Channel: merch-ideen",
+  "i": "produkte/27-unterhose-yayk/bild.png"
  }
 ];
